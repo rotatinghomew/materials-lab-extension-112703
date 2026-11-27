@@ -1,0 +1,16 @@
+[
+  {
+    "id": "G7",
+    "manager": "u16",
+    "installation": "I71",
+    "dataset": "D7",
+    "purpose": "校准"
+  },
+  {
+    "id": "G8",
+    "manager": "u18",
+    "installation": "I81",
+    "dataset": "D8",
+    "purpose": "拼图"
+  }
+]

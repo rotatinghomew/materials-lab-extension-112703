@@ -1,0 +1,107 @@
+[
+  {
+    "at": 1,
+    "kind": "安装审批",
+    "ref": "I71",
+    "facts": {
+      "version": "1.4",
+      "approver": "u16",
+      "ops": [
+        "sanitized.read",
+        "summary.publish"
+      ]
+    }
+  },
+  {
+    "at": 4,
+    "kind": "安装审批",
+    "ref": "I81",
+    "facts": {
+      "version": "1.4",
+      "approver": "u18",
+      "ops": [
+        "sanitized.read",
+        "summary.publish"
+      ]
+    }
+  },
+  {
+    "at": 10,
+    "kind": "数据读取",
+    "ref": "I71",
+    "facts": {
+      "job": "JB41",
+      "op": "sanitized.read",
+      "dataset": "D7"
+    }
+  },
+  {
+    "at": 14,
+    "kind": "提交结果",
+    "ref": "I81",
+    "facts": {
+      "job": "JB45",
+      "external_id": "rece-8"
+    }
+  },
+  {
+    "at": 16,
+    "kind": "更换管理人",
+    "ref": "G7",
+    "facts": {
+      "old": "u16",
+      "new": "u17"
+    }
+  },
+  {
+    "at": 20,
+    "kind": "升级提议",
+    "ref": "I71",
+    "facts": {
+      "version": "1.5"
+    }
+  },
+  {
+    "at": 23,
+    "kind": "升级提议",
+    "ref": "I81",
+    "facts": {
+      "version": "2.0"
+    }
+  },
+  {
+    "at": 26,
+    "kind": "批准收回",
+    "ref": "I71",
+    "facts": {
+      "op": "summary.publish"
+    }
+  },
+  {
+    "at": 32,
+    "kind": "发布信任停用",
+    "ref": "pub-a",
+    "facts": {
+      "version": "1.4"
+    }
+  },
+  {
+    "at": 35,
+    "kind": "回执",
+    "ref": "I81",
+    "facts": {
+      "job": "JB45",
+      "external_id": "rece-8",
+      "receiver": "accepted"
+    }
+  },
+  {
+    "at": 40,
+    "kind": "试图继续",
+    "ref": "I71",
+    "facts": {
+      "job": "JB41",
+      "op": "summary.publish"
+    }
+  }
+]

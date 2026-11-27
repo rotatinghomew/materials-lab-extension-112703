@@ -1,0 +1,10 @@
+{
+  "publisher": "pub-a",
+  "plugin": "scale-adapter",
+  "version": "2.0",
+  "operations": [
+    "raw.read",
+    "summary.publish"
+  ],
+  "public_key": "pub-a.pub"
+}
